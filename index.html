@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Barlow:wght@300;400;500&family=Barlow+Semi+Condensed:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
 :root {
   --bg:      #F5F7F7;
   --bg2:     #87c3d44a;
@@ -18,7 +18,7 @@
   --muted:   #7a7670;
   --border:  rgba(26,25,22,0.1);
   --border2: rgba(26,25,22,0.18);
-
+ 
   --c1: #102347;
   --c1l: #e7f1fd;
   --c2: #3a6b3a;
@@ -33,14 +33,14 @@
   --c6l: #e7f9f9;
   --c7: #555;
   --c7l: #f0efed;
-
+ 
   --font-head: 'Barlow Condensed', sans-serif;
   --font-semi: 'Barlow Semi Condensed', sans-serif;
   --font-body: 'Barlow', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
   --r: 8px;
 }
-
+ 
 html { scroll-behavior: smooth; }
 body {
   font-family: var(--font-body);
@@ -49,7 +49,7 @@ body {
   font-size: 15px;
   line-height: 1.65;
 }
-
+ 
 /* ── HEADER ── */
 .site-header {
   background: var(--text);
@@ -104,7 +104,7 @@ body {
   font-family: var(--font-mono); font-size: 10px; color: rgba(255,255,255,0.4);
   border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; padding: 2px 8px;
 }
-
+ 
 /* ── LAYOUT ── */
 .layout {
   display: grid;
@@ -113,7 +113,7 @@ body {
   margin: 0 auto;
   min-height: calc(100vh - 58px);
 }
-
+ 
 /* ── SIDEBAR ── */
 .sidebar {
   background: var(--bg2);
@@ -161,10 +161,10 @@ body {
 .stat-row:last-child { border-bottom: none; }
 .stat-lbl { font-size: 11px; color: var(--muted); font-family: var(--font-semi); }
 .stat-val { font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--text); }
-
+ 
 /* ── MAIN ── */
 .main { padding: 36px 48px 80px; }
-
+ 
 /* ── HERO ── */
 .hero {
   margin-bottom: 44px;
@@ -242,7 +242,7 @@ body {
   font-family: var(--font-semi);
 }
 .search-notice span { color: var(--c1); font-weight: 600; }
-
+ 
 /* ── SECTION ── */
 .section {
   margin-bottom: 16px;
@@ -253,7 +253,7 @@ body {
   background: var(--card);
 }
 .section.hidden-section { display: none; }
-
+ 
 /* ── SECTION HEADER (clickable toggle) ── */
 .sec-hdr {
   display: flex;
@@ -312,7 +312,7 @@ body {
 .section.collapsed .sec-toggle svg { transform: rotate(-90deg); }
 .section.collapsed .terms-stack { display: none; }
 .section.collapsed .sec-hdr { border-bottom-color: transparent; }
-
+ 
 /* ── TERM CARDS ── */
 .terms-stack { display: flex; flex-direction: column; gap: 0; padding: 8px 14px 14px; background: var(--bg); }
 .term-card {
@@ -397,7 +397,7 @@ body {
   border-radius: 0 4px 4px 0;
   font-style: italic;
 }
-
+ 
 /* ── IMAGES ── */
 .term-img {
   width: 260px;
@@ -411,7 +411,7 @@ body {
 .term-img.half {
   width: 160px;
 }
-
+ 
 /* CATEGORY COLORS */
 .cat-ug  { --sec-color: var(--c1); }
 .cat-vlt { --sec-color: var(--c2); }
@@ -425,7 +425,7 @@ body {
 .cat-eq  .term-tag { background: var(--c4l); color: var(--c4); }
 .cat-aer .term-tag { background: var(--c5l); color: var(--c5); }
 .cat-doc .term-tag { background: var(--c6l); color: var(--c6); }
-
+ 
 /* ── FOOTER ── */
 .site-footer {
   background: var(--text);
@@ -439,14 +439,14 @@ body {
   letter-spacing: 0.06em;
 }
 .site-footer span { color: rgba(255,255,255,0.6); }
-
+ 
 mark {
   background: rgba(194,92,26,0.18);
   color: var(--c1);
   border-radius: 2px;
   padding: 0 2px;
 }
-
+ 
 /* Collapse-all button */
 .toggle-all-wrap {
   display: flex;
@@ -468,7 +468,7 @@ mark {
   transition: all 0.12s;
 }
 .btn-toggle-all:hover { background: var(--bg2); color: var(--text); }
-
+ 
 @media (max-width: 860px) {
   /* ── Header: 2 filas en móvil ── */
   .site-header {
@@ -488,7 +488,7 @@ mark {
     min-width: unset;
     width: 100%;
   }
-
+ 
   /* ── Layout ── */
   .layout { grid-template-columns: 1fr; min-height: unset; }
   .sidebar {
@@ -499,33 +499,33 @@ mark {
     padding: 16px 12px 20px;
   }
   .main { padding: 20px 16px 60px; }
-
+ 
   /* ── Hero ── */
   .hero { padding: 22px 18px; }
   .hero h1 { font-size: 26px; }
   .hero-sub { font-size: 13px; }
   .hero-chips { gap: 5px; }
   .hero-chip { font-size: 9px; }
-
+ 
   /* ── Sections ── */
   .section { scroll-margin-top: 120px; }
   .sec-title { font-size: 18px; }
-
+ 
   /* ── Term cards ── */
   .term-body { grid-template-columns: 1fr; }
   .term-l { border-right: none; border-bottom: 1px solid var(--border); }
   .term-r { padding: 12px 16px; }
   .term-def { font-size: 13px; }
-
+ 
   /* ── Images ── */
   .term-img { width: 100% !important; max-width: 100% !important; }
   .term-img.half { width: 100% !important; }
   .term-images-row { flex-direction: column; }
-
+ 
   /* ── Botones expandir/colapsar ── */
   .toggle-all-wrap { flex-direction: column; gap: 6px; }
   .btn-toggle-all { width: 100%; text-align: center; padding: 8px 12px; }
-
+ 
   /* ── Footer ── */
   .site-footer {
     flex-direction: column;
@@ -534,10 +534,10 @@ mark {
     padding: 16px 20px;
   }
 }
-
+ 
 /* ── TERM IMAGES ROW ── */
 .term-images-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; margin-top: 12px; }
-
+ 
 /* ── LANG BUTTON ── */
 .btn-lang {
   font-family: var(--font-mono);
@@ -554,10 +554,158 @@ mark {
 }
 .btn-lang:hover { background: rgba(255,255,255,0.12); color: #fff; }
 .btn-lang.en-active { background: #0b9dd3; border-color: #0b9dd3; color: #fff; }
+ 
+/* ── TERM INDEX PANEL ── */
+.term-index-panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.term-index-hdr {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-bottom: 2px solid var(--c6);
+  background: var(--card);
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.13s;
+}
+.term-index-hdr:hover { background: var(--bg); }
+.term-index-title {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--c6);
+  flex: 1;
+}
+.term-index-badge {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  padding: 3px 8px;
+  background: var(--c6l);
+  color: var(--c6);
+  border-radius: 3px;
+  letter-spacing: 0.06em;
+}
+.term-index-toggle {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.term-index-toggle svg { transition: transform 0.25s; }
+.term-index-panel.collapsed .term-index-toggle svg { transform: rotate(-90deg); }
+.term-index-panel.collapsed .term-index-body { display: none; }
+.term-index-body {
+  padding: 18px 20px 22px;
+  background: var(--bg);
+}
+.term-index-alpha-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+.alpha-btn {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 7px;
+  border-radius: 3px;
+  border: 1px solid var(--border2);
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.12s;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.alpha-btn:hover { background: var(--c6l); color: var(--c6); border-color: var(--c6); }
+.alpha-btn.has-terms { color: var(--text); border-color: var(--border2); }
+.alpha-btn.disabled { opacity: 0.3; cursor: default; pointer-events: none; }
+.term-index-groups { display: flex; flex-direction: column; gap: 0; }
+.alpha-group { margin-bottom: 12px; }
+.alpha-group-letter {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--c6);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 0 6px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
+}
+.alpha-group-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.index-term-chip {
+  font-family: var(--font-semi);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.12s;
+  line-height: 1.2;
+}
+.index-term-chip:hover {
+  background: var(--c6l);
+  border-color: var(--c6);
+  color: var(--c6);
+}
+.index-term-chip .chip-cat {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  padding: 1px 4px;
+  border-radius: 2px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+/* Sidebar index link */
+.nav-index-link {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 8px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: var(--muted);
+  font-family: var(--font-semi);
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: all 0.12s;
+  border-left: 2px solid transparent;
+  --accent: var(--c6);
+}
+.nav-index-link:hover { color: var(--text); background: var(--bg3); }
+.nav-index-link.active { color: var(--text); background: var(--card); border-left-color: var(--c6); }
+ 
+@media (max-width: 860px) {
+  .alpha-group-items { gap: 4px; }
+  .index-term-chip { font-size: 11px; padding: 3px 8px; }
+}
 </style>
 </head>
 <body>
-
+ 
 <!-- HEADER -->
 <header class="site-header">
   <div class="header-left">
@@ -572,9 +720,9 @@ mark {
     <button class="btn-lang" id="btn-lang" onclick="toggleLang()">EN</button>
   </div>
 </header>
-
+ 
 <div class="layout">
-
+ 
 <!-- SIDEBAR -->
 <aside class="sidebar">
   <div class="nav-section-label">Categorías</div>
@@ -611,20 +759,29 @@ mark {
     </a></li>
   </ul>
   <div class="sidebar-divider"></div>
+  <div class="nav-section-label">Índice</div>
+  <ul class="nav-list" style="margin-bottom:12px">
+    <li><a href="#term-index" class="nav-index-link" onclick="openTermIndex()">
+      <span class="nav-dot" style="background:var(--c6)"></span>
+      Índice alfabético
+      <span class="nav-count" id="index-count-badge">56</span>
+    </a></li>
+  </ul>
+  <div class="sidebar-divider"></div>
   <div class="nav-section-label">Resumen</div>
   <div class="stats-mini">
     <div class="stat-row"><span class="stat-lbl">Total definidos</span><span class="stat-val">56</span></div>
     <div class="stat-row"><span class="stat-lbl">Categorías</span><span class="stat-val">6</span></div>    
   </div>
 </aside>
-
+ 
 <!-- MAIN CONTENT -->
 <main class="main">
-
+ 
   <div id="search-notice" class="search-notice">
     Resultados para: <span id="search-label"></span>
   </div>
-
+ 
   <!-- HERO -->
   <div class="hero">
     <div class="hero-eyebrow">Uso interno · Telecomunicaciones · Constructabilidad</div>
@@ -637,12 +794,29 @@ mark {
       <span class="hero-chip">Constructability</span>
     </div>
   </div>
-
+ 
   <div class="toggle-all-wrap">
     <button class="btn-toggle-all" id="btn-expand-all">▼ Expandir todo</button>
     <button class="btn-toggle-all" id="btn-collapse-all">▲ Colapsar todo</button>
   </div>
-
+ 
+  <!-- ══════════════════════════════════════════
+       ÍNDICE ALFABÉTICO DE TÉRMINOS
+  ══════════════════════════════════════════ -->
+  <div class="term-index-panel" id="term-index">
+    <div class="term-index-hdr" onclick="toggleTermIndex(this)">
+      <div class="term-index-title">Índice de Términos</div>
+      <span class="term-index-badge" id="index-total-badge">56 términos</span>
+      <div class="term-index-toggle">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="term-index-body">
+      <div class="term-index-alpha-nav" id="alpha-nav"></div>
+      <div class="term-index-groups" id="alpha-groups"></div>
+    </div>
+  </div>
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 1 — UNDERGROUND CONSTRUCTION
   ══════════════════════════════════════════ -->
@@ -658,7 +832,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -672,7 +846,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -686,7 +860,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -700,7 +874,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -714,7 +888,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -728,7 +902,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -742,7 +916,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -756,7 +930,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -770,7 +944,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -784,10 +958,10 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 2 — VAULTS & ACCESS
   ══════════════════════════════════════════ -->
@@ -803,7 +977,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -817,7 +991,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -832,7 +1006,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -846,7 +1020,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -860,10 +1034,10 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 3 — FIBER CABLE
   ══════════════════════════════════════════ -->
@@ -879,7 +1053,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -893,7 +1067,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -906,7 +1080,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -919,7 +1093,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -932,7 +1106,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -946,10 +1120,10 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 4 — NETWORK EQUIPMENT
   ══════════════════════════════════════════ -->
@@ -965,7 +1139,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -976,7 +1150,7 @@ mark {
           <div class="term-r">
             <p class="term-def">Caja donde se conectan los cables drop de los clientes. Se instala principalmente en postes. El número de puertos indica cuántos clientes puede servir: <span class="code">OTE 4-port</span>, <span class="code">OTE 6-port</span>, <span class="code">OTE 8-port</span>, <span class="code">OTE 12-port</span>. Pueden existir variantes de mayor capacidad según el fabricante.</p>
             <p class="term-note">Ver también: MST y FDT, que son tipos alternativos de terminal con diferente diseño y capacidad.</p>
-
+ 
           <div class="term-images-row">
             <img src="14. OTE POLE.jpg" alt="OTE - Optical Terminal Equipment" class="term-img" style="width: 100%; max-width: 350px;">
             <img src="14.OTE UG.jpg" alt="OTE Underground" class="term-img" style="width: 100%; max-width: 350px;">
@@ -984,7 +1158,7 @@ mark {
         </div>
       </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -998,7 +1172,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1012,7 +1186,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1025,7 +1199,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card is-sub">
         <div class="term-body">
           <div class="term-l">
@@ -1038,7 +1212,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card is-sub">
         <div class="term-body">
           <div class="term-l">
@@ -1051,7 +1225,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card is-sub">
         <div class="term-body">
           <div class="term-l">
@@ -1064,7 +1238,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1078,7 +1252,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1092,7 +1266,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1105,10 +1279,10 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 5 — AERIAL CONSTRUCTION
   ══════════════════════════════════════════ -->
@@ -1124,7 +1298,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1138,7 +1312,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1152,7 +1326,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1166,7 +1340,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1180,7 +1354,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1193,7 +1367,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1206,7 +1380,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1220,7 +1394,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1234,7 +1408,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1248,7 +1422,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1261,7 +1435,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1275,7 +1449,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1288,7 +1462,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1301,7 +1475,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1315,7 +1489,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1328,7 +1502,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1341,7 +1515,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card is-sub">
         <div class="term-body">
           <div class="term-l">
@@ -1355,7 +1529,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card is-sub">
         <div class="term-body">
           <div class="term-l">
@@ -1369,7 +1543,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1382,7 +1556,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1395,7 +1569,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1408,10 +1582,10 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
   <!-- ══════════════════════════════════════════
        SECCIÓN 6 — DESIGN & DOCUMENTATION
   ══════════════════════════════════════════ -->
@@ -1427,7 +1601,7 @@ mark {
       </div>
     </div>
     <div class="terms-stack">
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1440,7 +1614,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1453,7 +1627,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1466,7 +1640,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1479,7 +1653,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1492,7 +1666,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1505,7 +1679,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1518,7 +1692,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1531,7 +1705,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1544,7 +1718,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1558,7 +1732,7 @@ mark {
           </div>
         </div>
       </div>
-
+ 
       <div class="term-card">
         <div class="term-body">
           <div class="term-l">
@@ -1571,25 +1745,25 @@ mark {
           </div>
         </div>
       </div>
-
+ 
     </div>
   </section>
-
+ 
 </main>
 </div>
-
+ 
 <footer class="site-footer">
   <span>FiberOps · Field Construction Glossary · Uso interno</span>
   <span>Telecomunicaciones · Constructabilidad · v2.0 · 2026</span>
 </footer>
-
+ 
 <script>
 // ── TOGGLE SECTION ──
 function toggleSection(hdr) {
   const section = hdr.closest('.section');
   section.classList.toggle('collapsed');
 }
-
+ 
 // ── EXPAND / COLLAPSE ALL ──
 document.getElementById('btn-expand-all').addEventListener('click', function() {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('collapsed'));
@@ -1597,46 +1771,46 @@ document.getElementById('btn-expand-all').addEventListener('click', function() {
 document.getElementById('btn-collapse-all').addEventListener('click', function() {
   document.querySelectorAll('.section').forEach(s => s.classList.add('collapsed'));
 });
-
+ 
 // ── SEARCH ──
 const input = document.getElementById('search-input');
 const notice = document.getElementById('search-notice');
 const label = document.getElementById('search-label');
-
+ 
 function norm(s) {
   return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 }
-
+ 
 input.addEventListener('input', function() {
   const q = norm(this.value.trim());
   const cards = document.querySelectorAll('.term-card');
   const sections = document.querySelectorAll('.section');
-
+ 
   if (!q) {
     cards.forEach(c => c.classList.remove('hidden'));
     sections.forEach(s => s.classList.remove('hidden-section'));
     notice.style.display = 'none';
     return;
   }
-
+ 
   sections.forEach(s => s.classList.remove('collapsed'));
   notice.style.display = 'block';
   label.textContent = '"' + this.value.trim() + '"';
-
+ 
   cards.forEach(card => {
     card.classList.toggle('hidden', !norm(card.textContent).includes(q));
   });
-
+ 
   sections.forEach(section => {
     const visible = section.querySelectorAll('.term-card:not(.hidden)');
     section.classList.toggle('hidden-section', visible.length === 0);
   });
 });
-
+ 
 // ── ACTIVE NAV ──
 const ids = ['ug','vlt','cab','eq','aer','doc'];
 const navLinks = document.querySelectorAll('.nav-link');
-
+ 
 function updateNav() {
   const y = window.scrollY + 100;
   let cur = ids[0];
@@ -1649,10 +1823,10 @@ function updateNav() {
     a.classList.toggle('active', href === cur);
   });
 }
-
+ 
 window.addEventListener('scroll', updateNav, { passive: true });
 updateNav();
-
+ 
 // ── LANGUAGE TOGGLE ──
 const TRANS = {
   'Trench / Trenching': {
@@ -2028,9 +2202,164 @@ const TRANS = {
     }
   }
 };
-
+ 
 let currentLang = 'es';
-
+ 
+// ── TERM INDEX ──
+// Category metadata for chips
+const CAT_META = {
+  'ug':  { label: 'UG',  color: 'var(--c1)', bg: 'var(--c1l)' },
+  'vlt': { label: 'VLT', color: 'var(--c2)', bg: 'var(--c2l)' },
+  'cab': { label: 'CAB', color: 'var(--c3)', bg: 'var(--c3l)' },
+  'eq':  { label: 'EQ',  color: 'var(--c4)', bg: 'var(--c4l)' },
+  'aer': { label: 'AER', color: 'var(--c5)', bg: 'var(--c5l)' },
+  'doc': { label: 'DOC', color: 'var(--c6)', bg: 'var(--c6l)' },
+};
+ 
+function buildTermIndex() {
+  // Collect all term cards with their section category
+  var allTerms = [];
+  document.querySelectorAll('.section').forEach(function(sec) {
+    var catClass = '';
+    sec.classList.forEach(function(cls) { if (cls.startsWith('cat-')) catClass = cls.replace('cat-',''); });
+    sec.querySelectorAll('.term-card').forEach(function(card) {
+      var enEl = card.querySelector('.term-en');
+      if (!enEl) return;
+      var name = enEl.textContent.trim();
+      var id = card.id || '';
+      allTerms.push({ name: name, cat: catClass, card: card, section: sec });
+    });
+  });
+ 
+  // Give each card an id if missing
+  allTerms.forEach(function(t, i) {
+    if (!t.card.id) t.card.id = 'term-' + i;
+  });
+ 
+  // Sort alphabetically (ignoring special chars)
+  allTerms.sort(function(a, b) {
+    var ka = a.name.replace(/[^a-zA-Z0-9]/g,'').toUpperCase();
+    var kb = b.name.replace(/[^a-zA-Z0-9]/g,'').toUpperCase();
+    return ka.localeCompare(kb);
+  });
+ 
+  // Group by first letter
+  var groups = {};
+  allTerms.forEach(function(t) {
+    var letter = t.name.replace(/[^a-zA-Z0-9]/g,'').charAt(0).toUpperCase() || '#';
+    if (!isNaN(letter)) letter = '#';
+    if (!groups[letter]) groups[letter] = [];
+    groups[letter].push(t);
+  });
+ 
+  var letters = Object.keys(groups).sort(function(a, b) {
+    if (a === '#') return 1;
+    if (b === '#') return -1;
+    return a.localeCompare(b);
+  });
+ 
+  // Update total badge
+  var total = allTerms.length;
+  document.getElementById('index-total-badge').textContent = total + ' términos';
+  document.getElementById('index-count-badge').textContent = total;
+ 
+  // Build alpha nav
+  var nav = document.getElementById('alpha-nav');
+  var alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('');
+  alphabet.forEach(function(l) {
+    var btn = document.createElement('button');
+    btn.className = 'alpha-btn' + (groups[l] ? ' has-terms' : ' disabled');
+    btn.textContent = l;
+    if (groups[l]) {
+      btn.onclick = function() {
+        var el = document.getElementById('alpha-group-' + l);
+        if (el) {
+          // Open the index panel if collapsed
+          var panel = document.getElementById('term-index');
+          if (panel.classList.contains('collapsed')) panel.classList.remove('collapsed');
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+    }
+    nav.appendChild(btn);
+  });
+ 
+  // Build groups
+  var container = document.getElementById('alpha-groups');
+  letters.forEach(function(letter) {
+    var group = document.createElement('div');
+    group.className = 'alpha-group';
+    group.id = 'alpha-group-' + letter;
+ 
+    var lbl = document.createElement('div');
+    lbl.className = 'alpha-group-letter';
+    lbl.textContent = letter === '#' ? '0–9' : letter;
+    group.appendChild(lbl);
+ 
+    var items = document.createElement('div');
+    items.className = 'alpha-group-items';
+ 
+    groups[letter].forEach(function(t) {
+      var chip = document.createElement('a');
+      chip.className = 'index-term-chip';
+      chip.href = '#' + t.card.id;
+ 
+      var meta = CAT_META[t.cat] || { label: t.cat.toUpperCase(), color: 'var(--muted)', bg: 'var(--bg)' };
+ 
+      var catSpan = document.createElement('span');
+      catSpan.className = 'chip-cat';
+      catSpan.textContent = meta.label;
+      catSpan.style.background = meta.bg;
+      catSpan.style.color = meta.color;
+ 
+      chip.appendChild(document.createTextNode(t.name + ' '));
+      chip.appendChild(catSpan);
+ 
+      // On click: expand the section if collapsed, then scroll
+      chip.addEventListener('click', function(e) {
+        e.preventDefault();
+        var sec = t.section;
+        if (sec.classList.contains('collapsed')) sec.classList.remove('collapsed');
+        setTimeout(function() {
+          t.card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          // Brief highlight
+          t.card.style.transition = 'box-shadow 0.2s, border-color 0.2s';
+          t.card.style.boxShadow = '0 0 0 3px rgba(26,107,107,0.25)';
+          t.card.style.borderColor = 'var(--c6)';
+          setTimeout(function() {
+            t.card.style.boxShadow = '';
+            t.card.style.borderColor = '';
+          }, 1600);
+        }, 80);
+      });
+ 
+      items.appendChild(chip);
+    });
+ 
+    group.appendChild(items);
+    container.appendChild(group);
+  });
+}
+ 
+function toggleTermIndex(hdr) {
+  var panel = hdr.closest('.term-index-panel');
+  panel.classList.toggle('collapsed');
+}
+ 
+function openTermIndex() {
+  var panel = document.getElementById('term-index');
+  if (panel) {
+    panel.classList.remove('collapsed');
+    setTimeout(function() {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+  }
+}
+ 
+// Build index on load
+document.addEventListener('DOMContentLoaded', buildTermIndex);
+ 
+ 
 function toggleLang() {
   currentLang = currentLang === 'es' ? 'en' : 'es';
   document.querySelectorAll('.term-card').forEach(function(card) {
